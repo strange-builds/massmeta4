@@ -7248,5 +7248,7 @@
 #include "interface\fonts\tiny_unicode.dm"
 #include "interface\fonts\vcr_osd_mono.dm"
 #include "massmeta\modular_meta_features.dm"
+#include "massmeta_modular\new_gas\opasnium_canister.dm"
+#include "massmeta_modular\new_gas\opasnium_gas_datum.dm"
 #include "modular_meta\main_modular_include.dm"
 // END_INCLUDE
