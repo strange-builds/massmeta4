@@ -1,8 +1,8 @@
-## PostMeta (/tg/station Downstream)
+## Massmeta (/tg/station Downstream)
 
-[![Build Status](https://github.com/Alliance-codeBase/PostMeta/workflows/CI%20Suite/badge.svg)](https://github.com/Alliance-codeBase/PostMeta/actions?query=workflow%3A%22CI+Suite%22)
-[![Percentage of issues still open](https://isitmaintained.com/badge/open/Alliance-codeBase/PostMeta.svg)](https://isitmaintained.com/project/Alliance-codeBase/PostMeta)
-[![Average time to resolve an issue](https://isitmaintained.com/badge/resolution/Alliance-codeBase/PostMeta.svg)](https://isitmaintained.com/project/Alliance-codeBase/PostMeta)
+[![Build Status]]
+[![Percentage of issues still open]]
+[![Average time to resolve an issue]]
 
 [![resentment](.github/images/badges/built-with-resentment.svg)](.github/images/comics/131-bug-free.png)
 [![technical debt](.github/images/badges/contains-technical-debt.svg)](.github/images/comics/106-tech-debt-modified.png)
@@ -16,18 +16,18 @@
 ![Goodge](https://forthebadge.com/images/badges/ctrl-c-ctrl-v.svg)
 ![endingbadge](https://forthebadge.com/badges/built-with-swag.svg)
 
-| Website                 | Link                                                                                             |
-| ----------------------- | ------------------------------------------------------------------------------------------------ |
-| MassMeta Code           | [https://github.com/Alliance-codeBase/PostMeta/](https://github.com/Alliance-codeBase/PostMeta/) |
-| Guide to Modularization | [./modular_meta/modularization_guide_ru.md](./massmeta/modularization_guide.md)                  |
-| Our Discord             | [https://discord.gg/2VwaWtZcRh](https://discord.gg/2VwaWtZcRh)                                   |
-| /TG/ Website            | [https://www.tgstation13.org](https://www.tgstation13.org)                                       |
-| /TG/ Codedocs           | [https://codedocs.tgstation13.org/](https://codedocs.tgstation13.org/)                           |
-| /TG/ Coderbus Discord   | [https://discord.gg/Vh8TJp9](https://discord.gg/Vh8TJp9)                                         |
+| Website                 | Link                                                                            |
+| ----------------------- | ------------------------------------------------------------------------------- |
+| MassMeta Code           |                                                                                 |
+| Guide to Modularization | [./modular_meta/modularization_guide_ru.md](./massmeta/modularization_guide.md) |
+| Our Discord             |                                                                                 |
+| /TG/ Website            | [https://www.tgstation13.org](https://www.tgstation13.org)                      |
+| /TG/ Codedocs           | [https://codedocs.tgstation13.org/](https://codedocs.tgstation13.org/)          |
+| /TG/ Coderbus Discord   | [https://discord.gg/Vh8TJp9](https://discord.gg/Vh8TJp9)                        |
 
 This is MassMeta downstream fork of /tg/station SpaceStation 13.
 
-**Powered by PostMeta crew**
+**Powered by Massmeta**
 
 **_RUSSIAN TEXT ALERT_**
 
@@ -57,7 +57,7 @@ This is MassMeta downstream fork of /tg/station SpaceStation 13.
 
 [Гайд по тому как принять участие в разработке (на английском)](.github/CONTRIBUTING.md)
 
-**Если вы хотите, чтобы ваша фича попала в репозиторий на показ игрокам, то велком в `#Code-chat` в [нашем Дискорде](https://discord.gg/qxWZWft7BC).**
+**Если вы хотите, чтобы ваша фича попала в репозиторий на показ игрокам, то велком в `#Code-chat` в.**
 
 [/tg/station HACKMD account (BLOCKED in RU)](https://hackmd.io/@tgstation) - Design documentation here
 
